@@ -1,37 +1,125 @@
 # FlowDetail
 
-Sistema de gestão para estética automotiva
+**Sistema web para gestão de serviços de estética automotiva.**
 
 ## Sobre o projeto
 
-O **FlowDetail** é uma proposta de sistema para apoiar a organização e a gestão de uma estética automotiva. A ideia surgiu da experiência prática de administrar uma estética de pequeno porte e da busca por ferramentas simples para acompanhar os serviços e as finanças do negócio.
+O **FlowDetail** é uma proposta de sistema web desenvolvida com o objetivo de auxiliar na organização e administração de pequenos negócios do segmento de estética automotiva.
 
-O objetivo central é atender inicialmente à própria empresa, contribuindo com a rotina empreendedora. Em uma etapa futura, o sistema poderá ser adaptado para outras estéticas automotivas e lava-jatos.
+A ideia surgiu a partir da experiência prática com a administração de uma estética automotiva de pequeno porte, identificando a necessidade de centralizar informações, organizar agendamentos, controlar movimentações financeiras e facilitar a elaboração de orçamentos.
 
-## Escopo inicial planejado
+Inicialmente, o sistema será desenvolvido para atender às necessidades do próprio negócio, considerando sua rotina e seus processos operacionais. Futuramente, existe a possibilidade de adaptar a solução para outras estéticas automotivas e lava-jatos.
 
-- **Agendamentos:** registrar e organizar os serviços marcados.
-- **Controle financeiro:** acompanhar entradas e despesas da estética.
-- **Orçamentos:** gerar propostas de serviço em texto e em PDF.
+> FlowDetail é o nome provisório do projeto e poderá ser ajustado durante seu desenvolvimento.
 
-O escopo ainda poderá ser ajustado após o levantamento dos requisitos e a orientação acadêmica.
+## Objetivos
+
+- Centralizar as informações administrativas da estética automotiva.
+- Organizar clientes, veículos, serviços e agendamentos.
+- Facilitar o controle de receitas e despesas.
+- Automatizar processos financeiros relacionados à execução dos serviços.
+- Simplificar a elaboração e emissão de orçamentos.
+- Oferecer uma solução prática e adequada à realidade de pequenos negócios do setor.
+
+## Funcionalidades planejadas
+
+### 1. Gerenciamento de clientes e veículos
+- Cadastro e gerenciamento de clientes.
+- Cadastro de veículos vinculados aos respectivos clientes.
+- Possibilidade de cadastrar rapidamente um cliente durante a criação de um agendamento.
+
+### 2. Gerenciamento de serviços
+- Cadastro dos serviços oferecidos pela estética.
+- Definição de preços e duração estimada dos serviços.
+- Utilização dos serviços cadastrados na composição de agendamentos e orçamentos.
+
+### 3. Agendamentos
+- Registro e gerenciamento de agendamentos.
+- Associação de clientes, veículos e múltiplos serviços.
+- Cálculo automático da duração total com base nos serviços selecionados.
+- Verificação de disponibilidade e bloqueio de horários conflitantes.
+
+### 4. Controle financeiro
+- Registro manual de receitas e despesas.
+- Geração automática de receitas relacionadas aos serviços concluídos.
+- Identificação de receitas pendentes e recebidas.
+- Atualização do lançamento financeiro após a confirmação do pagamento.
+- Consulta e acompanhamento das movimentações financeiras.
+
+**Fluxo da receita automática:**
+
+1. O serviço é marcado como concluído.
+2. O sistema gera automaticamente uma receita pendente.
+3. Após a confirmação do pagamento, o lançamento passa para o status recebido.
+
+### 5. Gerenciamento de orçamentos
+- Elaboração de orçamentos com os serviços selecionados.
+- Cálculo automático dos valores.
+- Geração de orçamentos em formato textual.
+- Exportação de documentos em PDF.
+- Consulta ao histórico de orçamentos.
+
+### 6. Autenticação e backups
+- Acesso ao sistema mediante login.
+- Utilização individual pelo proprietário do negócio.
+- Geração de backups manuais.
+- Realização de backups automáticos.
+- Possibilidade de restauração dos dados.
 
 ## Funcionamento previsto
 
-A primeira versão está sendo pensada para funcionar localmente, em um servidor executado na própria máquina do responsável pelo negócio. Assim, o sistema poderá ser acessado para apoiar a operação diária da estética.
+A primeira versão do FlowDetail está planejada para funcionar localmente, utilizando um servidor executado na própria máquina do responsável pelo negócio.
+
+Essa abordagem permitirá desenvolver e validar inicialmente o sistema em um ambiente controlado, atendendo às necessidades operacionais da estética.
+
+Possibilidades futuras de hospedagem externa e acesso remoto poderão ser avaliadas conforme a evolução do projeto.
 
 ## Tecnologias
 
-A linguagem, os frameworks, o banco de dados e as demais ferramentas ainda estão **em definição**. A escolha será feita após conversa com o orientador, considerando os requisitos do projeto e a orientação acadêmica.
+As tecnologias utilizadas ainda estão em fase de definição.
+
+A escolha da linguagem de programação, dos frameworks, do banco de dados e das ferramentas complementares será realizada durante o planejamento técnico, considerando os requisitos levantados e as orientações acadêmicas.
+
+## Organização da documentação
+
+A documentação do projeto será mantida no diretório `docs/`, reunindo especificações, regras de negócio, modelagem, planejamento e demais registros necessários ao desenvolvimento.
+
+```text
+FlowDetail/
+├── README.md
+├── docs/
+│   ├── 01-visao-geral.md
+│   ├── 02-escopo.md
+│   ├── 03-especificacao-requisitos.md
+│   ├── 04-regras-negocio.md
+│   └── ...
+└── src/
+```
+
+A estrutura será ampliada conforme o avanço do planejamento e da implementação.
 
 ## Contexto acadêmico
 
-A possibilidade de desenvolver esta proposta como **PI e/ou PP no IFRN** ainda está pendente de alinhamento com o orientador e a coordenação. O formato e o escopo acadêmico serão definidos após essa orientação.
+O projeto está sendo desenvolvido no contexto do curso Técnico em Informática para Internet do IFRN — Campus Caicó.
 
-## Status
+A proposta poderá ser utilizada como base para atividades acadêmicas, incluindo Projeto Integrador (PI) e outras atividades curriculares, desde que sua aplicação, escopo e documentação sejam devidamente alinhados e validados com os professores e a coordenação responsáveis.
 
-**Planejamento inicial.** Este repositório contém apenas a documentação introdutória da proposta. Requisitos, tecnologias e próximos passos ainda serão definidos.
+O desenvolvimento também busca aplicar conhecimentos de engenharia de software, levantamento de requisitos, documentação técnica e gerenciamento de versões com Git e GitHub.
 
-## Observação
+## Gerenciamento de versões
 
-DetailFlow é um nome provisório para o projeto e poderá ser revisto durante o planejamento.
+O projeto utiliza **Git** para controle de versão e **GitHub** para hospedagem do repositório remoto.
+
+O histórico de desenvolvimento será organizado por meio de commits documentados e utilização de branches, seguindo um fluxo de trabalho definido e registrado na documentação.
+
+## Status do projeto
+
+**Em fase de planejamento e documentação.**
+
+Atualmente, o foco está no levantamento e na especificação dos requisitos, na definição das regras de negócio e na organização da documentação técnica.
+
+A implementação será iniciada após a consolidação e validação das etapas de planejamento.
+
+---
+
+*FlowDetail — Organização e gestão para a estética automotiva.*
