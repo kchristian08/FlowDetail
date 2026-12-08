@@ -4,7 +4,7 @@ Sistema de gestão para estética automotiva
 
 ## Sobre o projeto
 
-O **DetailFlow** é uma proposta de sistema para apoiar a organização e a gestão de uma estética automotiva. A ideia surgiu da experiência prática de administrar uma estética de pequeno porte e da busca por ferramentas simples para acompanhar os serviços e as finanças do negócio.
+O **FlowDetail** é uma proposta de sistema para apoiar a organização e a gestão de uma estética automotiva. A ideia surgiu da experiência prática de administrar uma estética de pequeno porte e da busca por ferramentas simples para acompanhar os serviços e as finanças do negócio.
 
 O objetivo central é atender inicialmente à própria empresa, contribuindo com a rotina empreendedora. Em uma etapa futura, o sistema poderá ser adaptado para outras estéticas automotivas e lava-jatos.
 
