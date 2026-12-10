@@ -1,8 +1,8 @@
-# Especificação de Requisitos de Software (ERS) — DetailFlow
+# Especificação de Requisitos de Software (ERS) — FlowDetail
 
 | Campo | Informação |
 |---|---|
-| Projeto | DetailFlow (nome provisório) |
+| Projeto | FlowDetail |
 | Documento | DF-ERS-001 |
 | Versão | 0.3 — minuta para validação |
 | Data | 08/12/2026 |
@@ -18,11 +18,11 @@
 
 ### 1.1 Objetivo
 
-Este documento registra os requisitos funcionais, não funcionais e as regras de negócio identificados para o DetailFlow. Serve como referência para análise, modelagem, implementação e testes. Os requisitos representam o entendimento atual e deverão ser revisados conforme o levantamento evoluir.
+Este documento registra os requisitos funcionais, não funcionais e as regras de negócio identificados para o FlowDetail. Serve como referência para análise, modelagem, implementação e testes. Os requisitos representam o entendimento atual e deverão ser revisados conforme o levantamento evoluir.
 
 ### 1.2 Objetivo do sistema
 
-O DetailFlow pretende apoiar o gerenciamento de uma pequena empresa de estética automotiva, reunindo o controle de clientes, veículos, serviços, agendamentos, orçamentos e movimentações financeiras.
+O FlowDetail pretende apoiar o gerenciamento de uma pequena empresa de estética automotiva, reunindo o controle de clientes, veículos, serviços, agendamentos, orçamentos e movimentações financeiras.
 
 A primeira versão será destinada ao proprietário do negócio, em ambiente local. A possibilidade de adaptar ou disponibilizar o sistema futuramente para outras estéticas automotivas e lava-jatos é uma perspectiva de evolução, não uma funcionalidade obrigatória da primeira versão.
 
@@ -215,7 +215,7 @@ Esta é uma visão conceitual inicial. Atributos, cardinalidades e restrições 
 5. Os valores históricos de agendamentos e orçamentos deverão ser preservados.
 6. O fluxo financeiro distinguirá serviço concluído, receita pendente e receita recebida.
 7. A tecnologia de implementação ainda não está definida.
-8. O nome DetailFlow é provisório e poderá ser alterado.
+8. O nome FlowDetail é a denominação oficial do sistema.
 
 ## 8. Critérios gerais de aceitação
 

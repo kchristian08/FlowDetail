@@ -82,12 +82,12 @@ A escolha da linguagem de programação, dos frameworks, do banco de dados e das
 
 ## Organização da documentação
 
-A documentação do projeto será mantida no diretório `docs/`, reunindo especificações, regras de negócio, modelagem, planejamento e demais registros necessários ao desenvolvimento.
+A documentação do projeto será mantida no diretório `Docs/`, reunindo especificações, regras de negócio, modelagem, planejamento e demais registros necessários ao desenvolvimento.
 
 ```text
 FlowDetail/
 ├── README.md
-├── docs/
+├── Docs/
 │   ├── 01-visao-geral.md
 │   ├── 02-escopo.md
 │   ├── 03-especificacao-requisitos.md

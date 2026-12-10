@@ -1,4 +1,4 @@
-# DetailFlow — Regras de Negócio
+# FlowDetail — Regras de Negócio
 
 **Identificador:** DOC-DF-04  
 **Versão:** 0.1  
@@ -9,13 +9,13 @@
 
 ## 1. Objetivo
 
-Este documento reúne as regras de negócio que orientam o funcionamento do DetailFlow. As regras descrevem restrições, cálculos e comportamentos que o sistema deverá respeitar, independentemente das tecnologias utilizadas na implementação.
+Este documento reúne as regras de negócio que orientam o funcionamento do FlowDetail. As regras descrevem restrições, cálculos e comportamentos que o sistema deverá respeitar, independentemente das tecnologias utilizadas na implementação.
 
 As regras foram elaboradas a partir das decisões já confirmadas para o projeto. Pontos ainda não definidos estão identificados na seção 7 e não devem ser tratados como decisões aprovadas.
 
 ## 2. Contexto do sistema
 
-O DetailFlow é um sistema web inicialmente destinado à administração de uma única estética automotiva, operado pelo proprietário. O escopo previsto inclui cadastro de clientes, veículos e serviços, agendamentos, orçamentos e controle financeiro.
+O FlowDetail é um sistema web inicialmente destinado à administração de uma única estética automotiva, operado pelo proprietário. O escopo previsto inclui cadastro de clientes, veículos e serviços, agendamentos, orçamentos e controle financeiro.
 
 A primeira implantação foi planejada para uso local. A escolha definitiva da arquitetura, das tecnologias e dos mecanismos de segurança ainda deverá ser validada durante o planejamento técnico.
 
@@ -120,9 +120,9 @@ O lançamento deve ser atualizado, e não duplicado, quando o pagamento for conf
 
 Este documento deve ser lido em conjunto com:
 
-- `docs/01-visao-geral.md` — apresenta a visão e os objetivos do projeto.
-- `docs/02-escopo.md` — delimita o que está dentro e fora do escopo.
-- `docs/03-especificacao-requisitos.md` — apresenta os requisitos funcionais e não funcionais.
+- `Docs/01-visao-geral.md` — apresenta a visão e os objetivos do projeto.
+- `Docs/02-escopo.md` — delimita o que está dentro e fora do escopo.
+- `Docs/03-especificacao-requisitos.md` — apresenta os requisitos funcionais e não funcionais.
 
 Os identificadores das regras de negócio devem permanecer consistentes entre os documentos. Se uma regra for alterada, os documentos relacionados deverão ser revisados.
 
@@ -163,7 +163,7 @@ Os itens abaixo não são decisões aprovadas. Devem ser discutidos e registrado
 
 | Versão | Data | Descrição |
 |---|---|---|
-| 0.1 | 08/12/2026 | Primeira consolidação das regras de negócio a partir das decisões confirmadas do DetailFlow. |
+| 0.1 | 08/12/2026 | Primeira consolidação das regras de negócio a partir das decisões confirmadas do FlowDetail. |
 
 ---
 
