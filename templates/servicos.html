@@ -32,6 +32,17 @@
                 </p>
             {% endif %}
 
+            {% if atualizado %}
+                <p class="mensagem-sucesso">
+                    Serviço atualizado com sucesso!
+                </p>
+            {% if excluido %}
+                <p class="mensagem-sucesso">
+                    Serviço excluído com sucesso!
+                </p>
+{% endif %}
+{% endif %}
+
             <form method="POST">
                 <label for="descricao">Descrição do serviço</label>
                 <input type="text" id="descricao" name="descricao"
@@ -61,6 +72,7 @@
                                 <th>Descrição</th>
                                 <th>Preço</th>
                                 <th>Duração</th>
+                                <th>Ações</th>
                             </tr>
                         </thead>
 
@@ -73,6 +85,22 @@
                                         R$ {{ servico.preco_centavos // 100 }},{{ "%02d"|format(servico.preco_centavos % 100) }}
                                     </td>
                                     <td>{{ servico.duracao_minutos }} min</td>
+                                    <td>
+                                        <div class="acoes">
+                                            <a class="botao-editar"
+                                                href="{{ url_for('editar_servico', id=servico.id) }}">
+                                                Editar
+                                            </a>
+
+                                            <form method="POST"
+                                                class="form-excluir"
+                                                action="{{ url_for('excluir_servico', id=servico.id) }}">
+                                            <button type="submit" class="botao-excluir">
+                                                Excluir
+                                            </button>
+                                        </form>
+                                    </div>
+                                </td>
                                 </tr>
                             {% endfor %}
                         </tbody>
@@ -87,5 +115,7 @@
     <footer>
         <p>FlowDetail - Beta 1.0</p>
     </footer>
+    
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
 </body>
 </html>
