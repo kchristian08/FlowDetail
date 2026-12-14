@@ -1,12 +1,12 @@
 
-from flask import Flask
+from flask import Flask, render_template
 
 app = Flask(__name__)
 
 
 @app.route("/")
 def index():
-    return "Bem-vindo ao FlowDetail - Beta 1.0!"
+    return render_template("index.html")
 
 
 if __name__ == "__main__":
