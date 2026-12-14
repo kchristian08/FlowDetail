@@ -32,6 +32,12 @@
                 </p>
             {% endif %}
 
+            {% if atualizado %}
+                <p class="mensagem-sucesso">
+                    Serviço atualizado com sucesso!
+                </p>
+{% endif %}
+
             <form method="POST">
                 <label for="descricao">Descrição do serviço</label>
                 <input type="text" id="descricao" name="descricao"
@@ -61,6 +67,7 @@
                                 <th>Descrição</th>
                                 <th>Preço</th>
                                 <th>Duração</th>
+                                <th>Ações</th>
                             </tr>
                         </thead>
 
@@ -73,6 +80,12 @@
                                         R$ {{ servico.preco_centavos // 100 }},{{ "%02d"|format(servico.preco_centavos % 100) }}
                                     </td>
                                     <td>{{ servico.duracao_minutos }} min</td>
+                                    <td>
+                                        <a class="botao-editar"
+                                            href="{{ url_for('editar_servico', id=servico.id) }}">
+                                            Editar
+                                        </a>
+</td>
                                 </tr>
                             {% endfor %}
                         </tbody>

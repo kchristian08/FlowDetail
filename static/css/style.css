@@ -135,3 +135,31 @@ th {
 tbody tr:hover {
     background-color: #f1f5f9;
 }
+.botao-editar {
+    display: inline-block;
+    background-color: #0284c7;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.botao-editar:hover {
+    background-color: #0369a1;
+}
+
+.botao-secundario {
+    display: block;
+    background-color: #64748b;
+    color: white;
+    padding: 12px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.botao-secundario:hover {
+    background-color: #475569;
+}
+
