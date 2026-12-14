@@ -13,3 +13,30 @@ def get_connection():
     connection.row_factory = sqlite3.Row
 
     return connection
+
+
+def init_db():
+    connection = get_connection()
+
+    try:
+        connection.execute("""
+            CREATE TABLE IF NOT EXISTS servicos (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                descricao TEXT NOT NULL
+                    CHECK (length(trim(descricao)) BETWEEN 1 AND 150),
+                preco_centavos INTEGER NOT NULL
+                    CHECK (preco_centavos >= 0),
+                duracao_minutos INTEGER NOT NULL
+                    CHECK (duracao_minutos > 0)
+            )
+        """)
+
+        connection.commit()
+
+    finally:
+        connection.close()
+
+
+if __name__ == "__main__":
+    init_db()
+    print("Banco de dados inicializado com sucesso.")
