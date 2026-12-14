@@ -104,8 +104,10 @@ def servicos():
         "servicos.html",
         sucesso=request.args.get("sucesso") == "1",
         atualizado=request.args.get("atualizado") == "1",
+        excluido=request.args.get("excluido") == "1",
         servicos=listar_servicos()
     )
+
 
 
 @app.route("/servicos/<int:id>/editar", methods=["GET", "POST"])
@@ -155,6 +157,25 @@ def editar_servico(id):
         servico=servico
     )
 
+@app.route("/servicos/<int:id>/excluir", methods=["POST"])
+def excluir_servico(id):
+    connection = get_connection()
+
+    try:
+        cursor = connection.execute(
+            "DELETE FROM servicos WHERE id = ?",
+            (id,)
+        )
+
+        if cursor.rowcount == 0:
+            abort(404)
+
+        connection.commit()
+
+    finally:
+        connection.close()
+
+    return redirect(url_for("servicos", excluido=1))
 
 if __name__ == "__main__":
     app.run()
