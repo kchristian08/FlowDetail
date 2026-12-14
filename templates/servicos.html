@@ -36,12 +36,13 @@
                 <p class="mensagem-sucesso">
                     Serviço atualizado com sucesso!
                 </p>
+            {% endif %}
+
             {% if excluido %}
                 <p class="mensagem-sucesso">
                     Serviço excluído com sucesso!
                 </p>
-{% endif %}
-{% endif %}
+            {% endif %}
 
             <form method="POST">
                 <label for="descricao">Descrição do serviço</label>
@@ -88,19 +89,19 @@
                                     <td>
                                         <div class="acoes">
                                             <a class="botao-editar"
-                                                href="{{ url_for('editar_servico', id=servico.id) }}">
+                                               href="{{ url_for('editar_servico', id=servico.id) }}">
                                                 Editar
                                             </a>
 
                                             <form method="POST"
-                                                class="form-excluir"
-                                                action="{{ url_for('excluir_servico', id=servico.id) }}">
-                                            <button type="submit" class="botao-excluir">
-                                                Excluir
-                                            </button>
-                                        </form>
-                                    </div>
-                                </td>
+                                                  class="form-excluir"
+                                                  action="{{ url_for('excluir_servico', id=servico.id) }}">
+                                                <button type="submit" class="botao-excluir">
+                                                    Excluir
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </td>
                                 </tr>
                             {% endfor %}
                         </tbody>
@@ -115,7 +116,7 @@
     <footer>
         <p>FlowDetail - Beta 1.0</p>
     </footer>
-    
+
     <script src="{{ url_for('static', filename='js/script.js') }}"></script>
 </body>
 </html>
