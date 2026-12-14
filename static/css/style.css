@@ -105,3 +105,33 @@ button:hover {
 .mensagem-erro {
     color: #b91c1c;
 }
+
+section + section {
+    margin-top: 25px;
+}
+
+.tabela-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #0f172a;
+    color: white;
+}
+
+tbody tr:hover {
+    background-color: #f1f5f9;
+}

@@ -8,6 +8,18 @@ app = Flask(__name__)
 init_db()
 
 
+def listar_servicos():
+    connection = get_connection()
+
+    try:
+        return connection.execute(
+            "SELECT * FROM servicos ORDER BY id DESC"
+        ).fetchall()
+
+    finally:
+        connection.close()
+
+
 @app.route("/")
 def index():
     return render_template("index.html")
@@ -47,7 +59,8 @@ def servicos():
         except (ValueError, InvalidOperation):
             return render_template(
                 "servicos.html",
-                erro="Preencha os campos corretamente."
+                erro="Preencha os campos corretamente.",
+                servicos=listar_servicos()
             ), 400
 
         connection = get_connection()
@@ -70,7 +83,8 @@ def servicos():
 
     return render_template(
         "servicos.html",
-        sucesso=request.args.get("sucesso") == "1"
+        sucesso=request.args.get("sucesso") == "1",
+        servicos=listar_servicos()
     )
 
 

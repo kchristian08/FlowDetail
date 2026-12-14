@@ -48,6 +48,40 @@
                 <button type="submit">Cadastrar serviço</button>
             </form>
         </section>
+
+        <section>
+            <h2>Serviços cadastrados</h2>
+
+            {% if servicos %}
+                <div class="tabela-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Descrição</th>
+                                <th>Preço</th>
+                                <th>Duração</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            {% for servico in servicos %}
+                                <tr>
+                                    <td>{{ servico.id }}</td>
+                                    <td>{{ servico.descricao }}</td>
+                                    <td>
+                                        R$ {{ servico.preco_centavos // 100 }},{{ "%02d"|format(servico.preco_centavos % 100) }}
+                                    </td>
+                                    <td>{{ servico.duracao_minutos }} min</td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            {% else %}
+                <p>Nenhum serviço cadastrado.</p>
+            {% endif %}
+        </section>
     </main>
 
     <footer>
