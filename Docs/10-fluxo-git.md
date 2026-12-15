@@ -4,8 +4,8 @@
 |---|---|
 | Projeto | FlowDetail |
 | Identificador | DOC-DF-10 |
-| Versão | 1.1 |
-| Data de atualização | 12/12/2026 |
+| Versão | 1.2 |
+| Data de atualização | 15/12/2026 |
 | Instituição | IFRN — Campus Caicó |
 | Curso | Técnico em Informática para Internet |
 | Disciplina relacionada | Tópicos Específicos I |
@@ -18,7 +18,7 @@ O FlowDetail é um projeto de sistema web voltado à gestão de serviços de est
 
 Sua proposta consiste em auxiliar o proprietário do estabelecimento no gerenciamento de clientes, veículos, serviços, agendamentos, orçamentos e movimentações financeiras.
 
-O projeto é desenvolvido individualmente e encontra-se em fase de planejamento, consolidação da documentação e preparação para o desenvolvimento do protótipo inicial.
+O projeto é desenvolvido individualmente e possui um protótipo funcional denominado Beta 1.0, com o módulo de gerenciamento de serviços implementado e validado por testes automatizados.
 
 O Git e o GitHub são utilizados para controlar as alterações, preservar o histórico de desenvolvimento, organizar atividades e integrar modificações ao repositório de maneira rastreável.
 
@@ -387,7 +387,7 @@ Os identificadores dos commits, os merges e as demais evidências encontram-se c
 
 ## 11. Aplicação nas próximas etapas
 
-A estratégia GitHub Flow continuará sendo utilizada durante o desenvolvimento do protótipo v0.1.
+A estratégia GitHub Flow continuará sendo utilizada durante o desenvolvimento do protótipo Beta 1.0.
 
 Estão previstas atividades relacionadas a:
 
@@ -455,13 +455,74 @@ CHACON, Scott; STRAUB, Ben. **Pro Git**. 2. ed. Apress, 2014. Disponível em: ht
 
 **Gerenciando Branches com Git-flow, GitHub Flow e TBD**. Engenharia de Software Moderna. Disponível em: https://engsoftmoderna.info/artigos/gitflow.html. Acesso registrado na versão anterior: 19 out. 2026.
 
+
+## 15.1. Consolidação do fluxo durante a implementação da Beta 1.0
+
+Durante a implementação da Beta 1.0, a estratégia GitHub Flow foi aplicada ao desenvolvimento do código-fonte, à correção de problemas e à validação automatizada do sistema.
+
+### Pull Requests complementares
+
+| PR | Branch | Finalidade |
+|---|---|---|
+| [#8](https://github.com/kchristian08/FlowDetail/pull/8) | docs/atualizacao-evidencias-git | Atualização das evidências de versionamento. |
+| [#9](https://github.com/kchristian08/FlowDetail/pull/9) | feat/estrutura-inicial | Configuração do ambiente e inicialização do Flask. |
+| [#10](https://github.com/kchristian08/FlowDetail/pull/10) | feat/interface-inicial | Implementação da interface HTML e CSS. |
+| [#11](https://github.com/kchristian08/FlowDetail/pull/11) | feat/banco-de-dados | Configuração do SQLite e criação da tabela de serviços. |
+| [#12](https://github.com/kchristian08/FlowDetail/pull/12) | feat/cadastro-servicos | Cadastro e listagem de serviços. |
+| [#13](https://github.com/kchristian08/FlowDetail/pull/13) | feat/gerenciamento-servicos | Edição, exclusão e confirmação com JavaScript. |
+| [#14](https://github.com/kchristian08/FlowDetail/pull/14) | fix/mensagem-exclusao | Correção da mensagem de exclusão. |
+| [#15](https://github.com/kchristian08/FlowDetail/pull/15) | test/validacao-prototipo | Implementação dos testes automatizados. |
+
+### Ampliação das convenções
+
+Além das convenções inicialmente estabelecidas, foram utilizados os seguintes tipos de commit e prefixos de branch:
+
+| Convenção | Finalidade |
+|---|---|
+| test/ | Branch destinada à implementação de testes. |
+| test: | Criação ou atualização de testes. |
+| style: | Alterações na apresentação visual da interface. |
+| chore: | Configurações e atividades de manutenção do projeto. |
+
+### Verificações durante o desenvolvimento
+
+A verificação das alterações passou a incluir:
+
+- Conferência da branch atual.
+- Compilação dos arquivos Python.
+- Testes HTTP utilizando o cliente de testes do Flask.
+- Verificação da persistência dos dados no SQLite.
+- Verificação dos arquivos ignorados pelo Git.
+- Execução de testes automatizados.
+- Conferência das alterações preparadas antes dos commits.
+
+### Resolução de problemas
+
+Durante a implementação da edição de serviços, um commit foi registrado incorretamente na branch main local.
+
+O problema foi identificado por meio dos comandos git status, git branch e git log.
+
+A correção consistiu no reposicionamento das referências locais, preservando o commit original e as alterações pendentes.
+
+Nenhum histórico remoto precisou ser sobrescrito.
+
+### Resultado da aplicação do fluxo
+
+A estratégia adotada permitiu organizar separadamente a documentação, a estrutura inicial, as interfaces, a persistência de dados, as funcionalidades, as correções e os testes.
+
+Até a integração do Pull Request #15, foram registradas 15 integrações por Pull Requests, mantendo o desenvolvimento incremental e a rastreabilidade das alterações.
+
+A estratégia GitHub Flow continuará sendo utilizada durante a evolução do FlowDetail.
+
 ## 16. Histórico de versões
 
 | Versão | Data | Descrição |
 |---|---|---|
 | 1.0 | — | Documentação inicial e complementações da estratégia GitHub Flow. |
 | 1.1 | 12/12/2026 | Consolidação dos procedimentos, justificativa da estratégia, convenções, representação do fluxo e atualização dos registros até o Pull Request #7. |
+| 1.2 | 15/12/2026 | Consolidação do fluxo utilizado na implementação da Beta 1.0, atualização dos Pull Requests até o PR #15 e registro das práticas de validação e resolução de problemas. |
 
 ---
 
 **Status:** estratégia de versionamento em utilização no projeto FlowDetail.
+

@@ -4,8 +4,8 @@
 |---|---|
 | Projeto | FlowDetail |
 | Identificador | DOC-DF-11 |
-| Versão | 1.1 |
-| Data de atualização | 12/12/2026 |
+| Versão | 1.2 |
+| Data de atualização | 15/12/2026 |
 | Instituição | IFRN — Campus Caicó |
 | Curso | Técnico em Informática para Internet |
 | Disciplina relacionada | Tópicos Específicos I |
@@ -600,12 +600,228 @@ As evidências apresentadas demonstram a aplicação prática do controle de ver
 
 O mesmo fluxo deverá ser utilizado durante a implementação do protótipo e das futuras funcionalidades do sistema.
 
+
+## 18.1. Evidências complementares da implementação da Beta 1.0
+
+Após a consolidação da documentação inicial, o desenvolvimento avançou para a implementação de um protótipo funcional do FlowDetail.
+
+A implementação foi realizada incrementalmente, utilizando Python, Flask, HTML, CSS, JavaScript e SQLite.
+
+### 18.1.1. Branches e Pull Requests complementares
+
+| PR | Branch | Merge commit |
+|---|---|---|
+| [#8](https://github.com/kchristian08/FlowDetail/pull/8) | docs/atualizacao-evidencias-git | `7c243e1` |
+| [#9](https://github.com/kchristian08/FlowDetail/pull/9) | feat/estrutura-inicial | `4991f77` |
+| [#10](https://github.com/kchristian08/FlowDetail/pull/10) | feat/interface-inicial | `b5080cd` |
+| [#11](https://github.com/kchristian08/FlowDetail/pull/11) | feat/banco-de-dados | `6c732b8` |
+| [#12](https://github.com/kchristian08/FlowDetail/pull/12) | feat/cadastro-servicos | `0fcdf67` |
+| [#13](https://github.com/kchristian08/FlowDetail/pull/13) | feat/gerenciamento-servicos | `8aba871` |
+| [#14](https://github.com/kchristian08/FlowDetail/pull/14) | fix/mensagem-exclusao | `91d9505` |
+| [#15](https://github.com/kchristian08/FlowDetail/pull/15) | test/validacao-prototipo | `fbfb2b6` |
+
+### 18.1.2. Histórico complementar de commits
+
+| Commit | Mensagem | PR |
+|---|---|---|
+| `2aa1646` | docs: atualiza fluxo e evidências de Git e GitHub | #8 |
+| `d629f4b` | chore: configura estrutura inicial do projeto | #9 |
+| `ecba4f0` | feat: inicializa aplicação Flask | #9 |
+| `e4351b5` | feat: adiciona página inicial do FlowDetail | #10 |
+| `ca5dae4` | style: adiciona estilização básica da interface | #10 |
+| `ff99bcf` | feat: configura conexão com banco SQLite | #11 |
+| `5f74a82` | feat: adiciona estrutura da tabela de serviços | #11 |
+| `28c70cc` | feat: implementa cadastro de serviços | #12 |
+| `56e45d1` | feat: implementa listagem de serviços | #12 |
+| `2069d60` | feat: implementa edição de serviços | #13 |
+| `eba5520` | feat: implementa exclusão de serviços | #13 |
+| `b026bdb` | feat: adiciona confirmação de exclusão | #13 |
+| `f2b53ee` | fix: corrige exibição da mensagem de exclusão | #14 |
+| `d747ef9` | test: adiciona testes do módulo de serviços | #15 |
+
+### 18.1.3. Evolução da implementação
+
+```mermaid
+flowchart TD
+    A["PR #8 — Atualização das evidências"] --> B["PR #9 — Estrutura inicial"]
+    B --> C["PR #10 — Interface HTML e CSS"]
+    C --> D["PR #11 — Banco de dados SQLite"]
+    D --> E["PR #12 — Cadastro e listagem"]
+    E --> F["PR #13 — Edição, exclusão e JavaScript"]
+    F --> G["PR #14 — Correção da mensagem"]
+    G --> H["PR #15 — Testes automatizados"]
+    H --> I["Beta 1.0 — Protótipo validado"]
+```
+
+### 18.1.4. Evidência de resolução de problemas com Git
+
+Durante a implementação do módulo de serviços, o commit de edição foi registrado incorretamente na branch main local.
+
+O comando git status apresentou:
+
+```text
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+```
+
+A análise do histórico identificou:
+
+```text
+2069d60 (HEAD -> main) feat: implementa edição de serviços
+0fcdf67 (origin/main, feat/gerenciamento-servicos)
+```
+
+As alterações relacionadas à exclusão de serviços ainda estavam na área de preparação.
+
+Para corrigir o posicionamento do commit, foram utilizados os comandos:
+
+```powershell
+git branch -f feat/gerenciamento-servicos 2069d60
+git switch feat/gerenciamento-servicos
+git branch -f main origin/main
+```
+
+Após a correção, as referências apresentaram a seguinte configuração:
+
+```text
+feat/gerenciamento-servicos 2069d60
+main                        0fcdf67
+```
+
+O commit foi publicado na branch correta:
+
+```powershell
+git push origin feat/gerenciamento-servicos
+```
+
+Em seguida, as alterações referentes à exclusão foram registradas em um novo commit.
+
+O procedimento preservou:
+
+- O commit original de edição.
+- As alterações preparadas da exclusão.
+- A integridade da branch principal.
+- O histórico remoto.
+- A estratégia GitHub Flow.
+
+Não foi necessário utilizar git reset --hard nem realizar push forçado.
+
+### 18.1.5. Evidência de correção de software
+
+Após a integração do CRUD completo, foi identificado um problema na exibição da mensagem de sucesso da exclusão.
+
+A condição responsável pela mensagem estava incorretamente aninhada na condição de atualização de serviços.
+
+A correção foi realizada na branch fix/mensagem-exclusao e registrada no commit:
+
+```text
+f2b53ee fix: corrige exibição da mensagem de exclusão
+```
+
+O teste executado retornou:
+
+```text
+Teste OK - Mensagem de exclusao
+```
+
+A alteração foi integrada por meio do Pull Request #14.
+
+### 18.1.6. Evidências de testes automatizados
+
+O arquivo tests/test_servicos.py foi implementado utilizando unittest e o cliente de testes do Flask.
+
+Os testes utilizam bancos SQLite temporários, independentes do banco de desenvolvimento.
+
+Comando executado:
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+Resultado registrado em 15/12/2026:
+
+```text
+test_arquivos_estaticos ... ok
+test_cadastro_invalido ... ok
+test_cadastro_servico ... ok
+test_edicao_invalida ... ok
+test_edicao_servico ... ok
+test_exclusao_por_get ... ok
+test_exclusao_servico ... ok
+test_listagem_servicos ... ok
+test_listagem_vazia ... ok
+test_pagina_inicial ... ok
+test_servico_inexistente ... ok
+test_vinculacao_javascript ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.492s
+
+OK
+```
+
+| Indicador | Resultado |
+|---|---:|
+| Testes executados | 12 |
+| Testes aprovados | 12 |
+| Falhas | 0 |
+| Erros | 0 |
+| Taxa de aprovação | 100% |
+| Tempo de execução | 1,492 s |
+
+Os resultados demonstram a aprovação dos cenários automatizados previstos para o módulo de serviços.
+
+A interação com a confirmação de exclusão em JavaScript foi verificada manualmente, conforme registrado no Pull Request #13.
+
+### 18.1.7. Indicadores consolidados
+
+Os indicadores abaixo consideram os registros até a integração do Pull Request #15.
+
+| Indicador | Quantidade |
+|---|---:|
+| Pull Requests integrados | 15 |
+| Branches de trabalho associadas | 15 |
+| Commits principais registrados | 21 |
+| Merge commits associados | 15 |
+| Commits da fase de implementação e validação | 13 |
+| Testes automatizados aprovados | 12 |
+| Operações do CRUD implementadas | 4 |
+
+A atualização final do README também foi registrada na branch docs/versao-beta:
+
+```text
+c48caea docs: atualiza README e instruções de execução
+```
+
+Esse commit pertence à etapa de encerramento documental, posterior ao recorte dos indicadores apresentados.
+
+### 18.1.8. Relação com a avaliação da dependência
+
+| Critério | Evidências apresentadas |
+|---|---|
+| Fluxo de trabalho | Aplicação prática do GitHub Flow, branches específicas e Pull Requests. |
+| Justificativa da estratégia | Fundamentação registrada no documento DOC-DF-10. |
+| Documentação | README, requisitos, regras de negócio, escopo e documentos de versionamento. |
+| Histórico | Commits incrementais, integrações e correções rastreáveis. |
+| Evidências e apresentação | Histórico público, registros do terminal, testes e resolução de problemas. |
+
+### 18.1.9. Considerações finais da Beta 1.0
+
+A utilização do Git e GitHub esteve presente durante as etapas de documentação, implementação, correção e validação do FlowDetail.
+
+A versão Beta 1.0 contempla um módulo funcional de gerenciamento de serviços, desenvolvido incrementalmente e integrado à branch principal mediante Pull Requests.
+
+As evidências registradas demonstram a aplicação prática dos conhecimentos de controle de versões abordados na disciplina de Tópicos Específicos I.
+
+O desenvolvimento dos demais módulos será realizado posteriormente, no contexto da evolução acadêmica e técnica do projeto.
+
 ## 19. Histórico de versões
 
 | Versão | Data | Descrição |
 |---|---|---|
 | 1.0 | — | Registro inicial das evidências de utilização do Git e GitHub. |
 | 1.1 | 12/12/2026 | Consolidação das evidências até o Pull Request #7, atualização do histórico, inclusão de registros do terminal, indicadores e relação com os critérios acadêmicos. |
+| 1.2 | 15/12/2026 | Consolidação das evidências da Beta 1.0, Pull Requests até o PR #15, histórico complementar de commits, resolução de problemas e resultados dos testes automatizados. |
 
 ---
 

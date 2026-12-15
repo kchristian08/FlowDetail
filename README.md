@@ -1,215 +1,232 @@
+
 # FlowDetail
 
 **Sistema web para gestão de serviços de estética automotiva.**
 
-## Sobre o projeto
+**Versão:** Beta 1.0  
+**Status:** Protótipo funcional validado  
+**Instituição:** IFRN — Campus Caicó  
+**Curso:** Técnico em Informática para Internet  
 
-O **FlowDetail** é um sistema web desenvolvido com o objetivo de auxiliar na organização e administração de pequenos negócios do segmento de estética automotiva.
+## 1. Sobre o projeto
 
-A ideia surgiu a partir da experiência prática com a administração de uma estética automotiva de pequeno porte, identificando a necessidade de centralizar informações, organizar agendamentos, controlar movimentações financeiras e facilitar a elaboração de orçamentos.
+O FlowDetail é um sistema web desenvolvido para auxiliar na organização e administração de pequenos negócios do segmento de estética automotiva.
 
-Inicialmente, o sistema será desenvolvido para atender às necessidades do próprio negócio, considerando sua rotina e seus processos operacionais. Futuramente, existe a possibilidade de adaptar a solução para outras estéticas automotivas e lava-jatos.
+O projeto surgiu a partir da experiência prática com a administração de uma estética automotiva de pequeno porte e da necessidade de centralizar informações, organizar serviços, controlar movimentações financeiras e facilitar a elaboração de orçamentos.
 
-## Objetivos
+## 2. Contexto acadêmico
 
-- Centralizar as informações administrativas da estética automotiva.
-- Organizar clientes, veículos, serviços e agendamentos.
-- Facilitar o controle de receitas e despesas.
-- Automatizar processos financeiros relacionados à execução dos serviços.
-- Simplificar a elaboração e emissão de orçamentos.
-- Oferecer uma solução prática e adequada à realidade de pequenos negócios do setor.
+O projeto é desenvolvido individualmente no contexto do curso Técnico em Informática para Internet do IFRN — Campus Caicó.
 
-## Funcionalidades planejadas
+Também é utilizado para aplicação prática dos conhecimentos de Git e GitHub abordados na disciplina de Tópicos Específicos I.
 
-### 1. Gerenciamento de clientes e veículos
+Sua continuidade está relacionada ao Projeto Integrador (PI) e à possibilidade de aproveitamento em atividades de Prática Profissional (PP), mediante validação acadêmica.
 
-- Cadastro e gerenciamento de clientes.
-- Cadastro de veículos vinculados aos respectivos clientes.
-- Possibilidade de cadastrar rapidamente um cliente durante a criação de um agendamento.
+## 3. Funcionalidades da Beta 1.0
 
-### 2. Gerenciamento de serviços
+A versão inicial contempla:
 
-- Cadastro dos serviços oferecidos pela estética.
-- Definição de preços e duração estimada dos serviços.
-- Consulta, edição e gerenciamento dos serviços cadastrados.
-- Utilização dos serviços cadastrados na composição de agendamentos e orçamentos.
+- Página inicial do sistema.
+- Cadastro de serviços.
+- Listagem de serviços.
+- Edição de serviços.
+- Exclusão de serviços.
+- Confirmação de exclusão com JavaScript.
+- Validação dos dados informados.
+- Persistência de dados com SQLite.
+- Mensagens de sucesso e erro.
+- Testes automatizados do módulo de serviços.
 
-### 3. Agendamentos
+O módulo de serviços permite registrar a descrição, o preço e a duração estimada de cada serviço.
 
-- Registro e gerenciamento de agendamentos.
-- Associação de clientes, veículos e múltiplos serviços.
-- Cálculo automático da duração total com base nos serviços selecionados.
-- Verificação de disponibilidade e bloqueio de horários conflitantes.
-- Preservação dos valores e das durações dos serviços registrados no agendamento.
+## 4. Funcionalidades futuras
 
-### 4. Controle financeiro
+- Gerenciamento de clientes e veículos.
+- Agendamento de serviços.
+- Controle financeiro.
+- Elaboração de orçamentos.
+- Exportação de orçamentos em PDF.
+- Autenticação de usuários.
+- Backups manuais e automáticos.
 
-- Registro manual de receitas e despesas.
-- Geração automática de receitas relacionadas aos serviços concluídos.
-- Identificação de receitas pendentes e recebidas.
-- Atualização do lançamento financeiro após a confirmação do pagamento.
-- Consulta e acompanhamento das movimentações financeiras.
-- Separação entre receitas pendentes e valores efetivamente recebidos.
+Essas funcionalidades pertencem ao escopo geral do projeto, mas não estão implementadas na Beta 1.0.
 
-**Fluxo da receita automática:**
-
-1. O serviço é marcado como concluído.
-2. O sistema gera automaticamente uma receita pendente.
-3. Após a confirmação do pagamento, o lançamento passa para o status recebido.
-
-A confirmação do pagamento deverá atualizar o lançamento existente, evitando a duplicação de receitas.
-
-### 5. Gerenciamento de orçamentos
-
-- Elaboração de orçamentos com os serviços selecionados.
-- Cálculo automático dos valores.
-- Geração de orçamentos em formato textual.
-- Exportação de documentos em PDF.
-- Consulta ao histórico de orçamentos.
-- Preservação dos valores registrados no momento da emissão.
-
-### 6. Autenticação e backups
-
-- Acesso ao sistema mediante login.
-- Utilização individual pelo proprietário do negócio.
-- Geração de backups manuais.
-- Realização de backups automáticos.
-- Possibilidade de restauração dos dados.
-
-## Funcionamento previsto
-
-A primeira versão do FlowDetail está planejada para funcionar localmente, utilizando um servidor executado na própria máquina do responsável pelo negócio.
-
-Essa abordagem permitirá desenvolver e validar inicialmente o sistema em um ambiente controlado, atendendo às necessidades operacionais da estética.
-
-Possibilidades futuras de hospedagem externa, acesso remoto e utilização por outros estabelecimentos poderão ser avaliadas conforme a evolução do projeto.
-
-## Tecnologias
-
-Para o desenvolvimento do protótipo inicial, foram selecionadas as seguintes tecnologias e ferramentas:
+## 5. Tecnologias utilizadas
 
 | Tecnologia | Finalidade |
 |---|---|
-| Python | Desenvolvimento da lógica da aplicação. |
-| Flask | Framework para desenvolvimento da aplicação web. |
-| SQLite | Armazenamento e gerenciamento dos dados. |
-| HTML | Estruturação das interfaces. |
-| CSS | Estilização das interfaces. |
-| JavaScript | Interatividade das interfaces, quando necessária. |
-| Git | Controle de versões. |
-| GitHub | Hospedagem do repositório e gerenciamento das alterações. |
+| Python | Lógica da aplicação |
+| Flask | Desenvolvimento web |
+| SQLite | Persistência de dados |
+| HTML | Estrutura das interfaces |
+| CSS | Estilização |
+| JavaScript | Interatividade |
+| Jinja | Renderização de templates |
+| unittest | Testes automatizados |
+| Git | Controle de versões |
+| GitHub | Hospedagem e gerenciamento do repositório |
 
-A seleção considera a proposta de execução local, a simplicidade de configuração e as necessidades iniciais do sistema.
-
-As tecnologias poderão ser revisadas durante o planejamento técnico e a orientação acadêmica.
-
-## Organização do repositório
-
-A documentação do projeto é mantida no diretório `Docs/`, reunindo especificações, regras de negócio, planejamento e registros relacionados ao desenvolvimento.
-
-### Estrutura documental atual
+## 6. Estrutura do projeto
 
 ```text
 FlowDetail/
-├── README.md
-└── Docs/
-    ├── 01-visao-geral.md
-    ├── 02-escopo.md
-    ├── 03-especificacao-requisitos.md
-    ├── 04-regras-negocio.md
-    ├── 10-fluxo-git.md
-    └── 11-evidencias-git.md
+├── Docs/
+│   ├── 01-visao-geral.md
+│   ├── 02-escopo.md
+│   ├── 03-especificacao-requisitos.md
+│   ├── 04-regras-negocio.md
+│   ├── 10-fluxo-git.md
+│   └── 11-evidencias-git.md
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── templates/
+│   ├── index.html
+│   ├── servicos.html
+│   └── editar_servico.html
+├── tests/
+│   └── test_servicos.py
+├── .gitignore
+├── app.py
+├── database.py
+├── requirements.txt
+└── README.md
 ```
 
-### Documentação
+O diretório `instance/`, contendo o banco de dados SQLite, é criado automaticamente durante a execução e não é versionado.
 
-| Documento | Descrição |
-|---|---|
-| [01 — Visão Geral](Docs/01-visao-geral.md) | Apresentação, objetivos e proposta do sistema. |
-| [02 — Escopo](Docs/02-escopo.md) | Definição dos limites e funcionalidades previstas. |
-| [03 — Especificação de Requisitos](Docs/03-especificacao-requisitos.md) | Requisitos funcionais, não funcionais e critérios de aceitação. |
-| [04 — Regras de Negócio](Docs/04-regras-negocio.md) | Regras e restrições que orientam o funcionamento do sistema. |
-| [10 — Fluxo Git](Docs/10-fluxo-git.md) | Estratégia de gerenciamento de versões adotada. |
-| [11 — Evidências Git](Docs/11-evidencias-git.md) | Registros da utilização do Git e GitHub. |
+## 7. Instalação e execução
 
-A estrutura do repositório será ampliada conforme o avanço da documentação e da implementação do código-fonte.
+### Pré-requisitos
 
-## Contexto acadêmico
+- Git.
+- Python 3.
+- Terminal de comandos.
 
-O projeto está sendo desenvolvido individualmente no contexto do curso Técnico em Informática para Internet do Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte (IFRN) — Campus Caicó.
+O ambiente utilizado no desenvolvimento foi Windows, com Python 3.14.7 e Flask 3.1.3.
 
-A proposta está relacionada ao desenvolvimento do Projeto Integrador (PI), com possibilidade de aproveitamento em atividades de Prática Profissional (PP), mediante alinhamento e validação com os professores e a coordenação responsáveis.
+### Clonar o repositório
 
-O projeto também é utilizado para aplicação prática dos conhecimentos de controle de versões com Git e GitHub, abordados na disciplina de Tópicos Específicos I.
+```powershell
+git clone https://github.com/kchristian08/FlowDetail.git
+cd FlowDetail
+```
 
-O desenvolvimento busca aplicar conhecimentos de:
+### Criar o ambiente virtual
 
-- Engenharia de software.
-- Levantamento e análise de requisitos.
-- Documentação técnica.
-- Modelagem de dados.
-- Desenvolvimento web.
-- Banco de dados.
-- Controle de versões.
-- Testes de software.
+```powershell
+py -3.14 -m venv .venv
+```
 
-## Gerenciamento de versões
+### Ativar o ambiente virtual no Windows
 
-O projeto utiliza Git para controle de versões e GitHub para hospedagem do repositório remoto.
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
 
-A estratégia de gerenciamento de versões adotada é o **GitHub Flow**, utilizando:
+### Instalar as dependências
 
-- Branch principal `main`.
+```powershell
+python -m pip install -r requirements.txt
+```
+
+### Executar a aplicação
+
+```powershell
+python app.py
+```
+
+Acesse no navegador:
+
+http://127.0.0.1:5000
+
+O banco de dados será inicializado automaticamente.
+
+## 8. Testes automatizados
+
+Os testes utilizam a biblioteca unittest e o cliente de testes do Flask.
+
+Para executar:
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+### Resultado registrado em 15/12/2026
+
+| Indicador | Resultado |
+|---|---:|
+| Testes executados | 12 |
+| Testes aprovados | 12 |
+| Falhas | 0 |
+| Erros | 0 |
+| Taxa de aprovação | 100% |
+| Tempo de execução | 1,492 s |
+
+Os testes utilizam bancos SQLite temporários, preservando os registros do ambiente de desenvolvimento.
+
+A interação com a confirmação de exclusão em JavaScript foi verificada manualmente.
+
+## 9. Gerenciamento de versões
+
+O projeto utiliza GitHub Flow como estratégia de controle de versões.
+
+O processo contempla:
+
+- Branch principal main.
 - Branches específicas para cada alteração.
-- Commits claros e objetivos.
-- Pull Requests.
-- Revisão das alterações antes da integração.
-- Merge das alterações na branch principal.
+- Commits pequenos e objetivos.
+- Publicação das branches no GitHub.
+- Criação e revisão de Pull Requests.
+- Integração mediante merge commits.
+- Sincronização do ambiente local.
 
-As branches são organizadas utilizando os seguintes prefixos:
+### Convenções utilizadas
 
 | Prefixo | Finalidade |
 |---|---|
-| `docs/` | Alterações na documentação. |
-| `feat/` | Implementação de funcionalidades. |
-| `fix/` | Correção de problemas. |
-| `refactor/` | Reorganização do código sem alteração de comportamento. |
+| docs/ | Documentação |
+| feat/ | Funcionalidades |
+| fix/ | Correções |
+| test/ | Testes |
+| refactor/ | Refatoração |
 
-Mais informações estão disponíveis no documento [Fluxo de Trabalho com Git e GitHub](Docs/10-fluxo-git.md).
+A implementação também utiliza os tipos de commit feat, fix, docs, test, style e chore.
 
-## Status do projeto
+## 10. Documentação
 
-**Em desenvolvimento — fase de planejamento e preparação da implementação inicial.**
+| Documento | Descrição |
+|---|---|
+| [Visão geral](Docs/01-visao-geral.md) | Apresentação e objetivos |
+| [Escopo](Docs/02-escopo.md) | Delimitação do projeto |
+| [Requisitos](Docs/03-especificacao-requisitos.md) | Especificação de requisitos |
+| [Regras de negócio](Docs/04-regras-negocio.md) | Regras do sistema |
+| [Fluxo Git](Docs/10-fluxo-git.md) | Estratégia de versionamento |
+| [Evidências Git](Docs/11-evidencias-git.md) | Evidências de utilização do Git e GitHub |
 
-### Planejamento e documentação
+## 11. Limitações da versão
 
-- [x] Definição da proposta do sistema.
-- [x] Definição dos objetivos.
-- [x] Elaboração da visão geral.
-- [x] Definição do escopo inicial.
-- [x] Levantamento inicial de requisitos.
-- [x] Levantamento inicial das regras de negócio.
-- [x] Definição do fluxo de gerenciamento de versões.
-- [x] Seleção das tecnologias para o protótipo.
-- [ ] Consolidação e validação dos requisitos.
-- [ ] Consolidação e validação das regras de negócio.
-- [ ] Modelagem de dados.
-- [ ] Definição da arquitetura do sistema.
+A Beta 1.0 é um protótipo acadêmico destinado à execução local e à utilização de dados fictícios.
 
-### Implementação
+A versão não possui autenticação, controle de acesso ou mecanismos completos de segurança para disponibilização pública.
 
-- [ ] Configuração do ambiente de desenvolvimento.
-- [ ] Desenvolvimento da estrutura inicial da aplicação.
-- [ ] Implementação do gerenciamento de serviços.
-- [ ] Implementação da autenticação.
-- [ ] Implementação do gerenciamento de clientes e veículos.
-- [ ] Implementação dos agendamentos.
-- [ ] Implementação do controle financeiro.
-- [ ] Implementação dos orçamentos.
-- [ ] Implementação dos mecanismos de backup.
-- [ ] Testes e validação do sistema.
+As funcionalidades do escopo geral serão desenvolvidas gradualmente nas próximas versões.
 
-O desenvolvimento será realizado de forma incremental, respeitando os requisitos documentados e as decisões validadas ao longo do projeto.
+## 12. Status do desenvolvimento
+
+- [x] Planejamento e documentação inicial.
+- [x] Definição do fluxo GitHub Flow.
+- [x] Configuração do ambiente.
+- [x] Desenvolvimento da aplicação Flask.
+- [x] Implementação da interface.
+- [x] Integração com SQLite.
+- [x] CRUD de serviços.
+- [x] Confirmação de exclusão com JavaScript.
+- [x] Testes automatizados.
+- [ ] Implementação dos demais módulos.
+- [ ] Validação da versão completa do sistema.
 
 ---
 
