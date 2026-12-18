@@ -8,6 +8,8 @@
 **Instituição:** IFRN — Campus Caicó  
 **Curso:** Técnico em Informática para Internet  
 
+**Autor:** Christian Kallil Dantas Farah
+
 ## 1. Sobre o projeto
 
 O FlowDetail é um sistema web desenvolvido para auxiliar na organização e administração de pequenos negócios do segmento de estética automotiva.
@@ -19,6 +21,8 @@ O projeto surgiu a partir da experiência prática com a administração de uma 
 O projeto é desenvolvido individualmente no contexto do curso Técnico em Informática para Internet do IFRN — Campus Caicó.
 
 Também é utilizado para aplicação prática dos conhecimentos de Git e GitHub abordados na disciplina de Tópicos Específicos I.
+
+O projeto também é utilizado para avaliação na disciplina TIN.1780 — Programação de Aplicação Web, ministrada pelo professor Romerito Campos de Andrade, com foco na aplicação prática de Flask, Jinja2 e JavaScript.
 
 Sua continuidade está relacionada ao Projeto Integrador (PI) e à possibilidade de aproveitamento em atividades de Prática Profissional (PP), mediante validação acadêmica.
 
